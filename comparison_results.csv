@@ -1,0 +1,5 @@
+,accuracy,F1,AUC,train_time_s,predict_time_s
+LogReg without PCA,0.808,0.352,0.707,0.029,
+LogReg with PCA,0.798,0.271,0.694,0.012,
+KNN without PCA,0.79,0.431,0.704,,1.678
+KNN with PCA,0.786,0.408,0.699,,0.1
